@@ -1,0 +1,30 @@
+body{
+    background-color: rgb(112, 85, 233);
+}
+
+h1{
+    text-align: center;
+}
+
+.counter{
+    display: flex;
+    justify-content: space-between;
+}
+
+.two{
+    height: 50px;
+    width: 100px;
+    background-color: aqua;
+}
+
+.three{
+    height: 50px;
+    width: 100px;
+    background-color: rgb(143, 223, 90);
+}
+
+.four{
+    height: 50px;
+    width: 100px;
+    background-color: rgb(224, 170, 70);
+}
